@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sirineh Daizy Anye portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0e2a);--ink:light-dark(#0e1233,#eef0ff);--soft:light-dark(#4a4f6e,#b5b9d8);--cob:#1e2a9c;--cob2:light-dark(#eef0ff,#141a52);--hot:#ff6a3d;--rule:light-dark(#dfe2f0,#262c66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:600;margin-bottom:12px}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lede{color:var(--soft);max-width:62ch;margin:0 0 32px;font-size:17px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#1e2a9cee;backdrop-filter:blur(8px);color:#fff;padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
+nav .av{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none;border:2px solid #fff}
+nav b{font-family:"Space Grotesk",Inter,sans-serif;font-size:18px;white-space:nowrap}
+nav .scroll{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}nav .scroll a{flex:none}
+nav .scroll a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;white-space:nowrap;opacity:.88}
+nav .scroll a:hover,nav .scroll a:focus-visible{background:#ffffff1f;opacity:1;outline:none}
+@media(max-width:700px){nav b,nav .av{display:none}nav .scroll{margin-left:0}}
+</style>
+<nav><div class="wrap"><img class="av" src="img/headshot.jpg" width="319" height="399" alt=""><b>Sirineh Daizy Anye</b><div class="scroll"><a href="#work">Projects</a><a href="#lab">Lab</a><a href="#research">Research</a><a href="#field">Field work</a><a href="#path">Path</a><a href="#skills">Skills</a><a href="#beyond">Beyond</a><a href="#life">Life</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--cob);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero h1{font-size:clamp(44px,6.6vw,84px);font-weight:700;letter-spacing:-.01em}
+.prov{margin:0 0 26px;padding-left:18px;border-left:4px solid var(--hot);font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(22px,2.6vw,30px);line-height:1.25;font-style:italic;max-width:24ch}
+.prov cite{display:block;font-style:normal;font-family:Inter,sans-serif;font-size:14px;color:#c3c9ff;margin-top:6px}
+.hero .sub{color:#ffb39c;font-weight:600;margin:-8px 0 16px}
+.hero .role{font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(20px,2.3vw,27px);margin:18px 0 18px;max-width:34ch;line-height:1.3;font-size:clamp(18px,1.8vw,22px)}
+.hero p{max-width:52ch;color:#dfe3ff;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn.p{background:var(--hot);border-color:var(--hot);color:#1a0d06}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.open{display:inline-block;margin:0 0 22px;padding:6px 14px;border-radius:999px;background:#ffffff1c;font-size:14.5px}
+.open i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--hot);margin-right:8px;font-style:normal}
+.portrait{margin:0;justify-self:center;position:relative;width:min(100%,440px)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:200px 200px 24px 24px;box-shadow:0 30px 60px #0a0f4a80}
+.portrait::before{content:"";position:absolute;inset:auto -18px -18px auto;width:120px;height:120px;border-radius:50%;background:var(--hot);z-index:-1}
+.portrait figcaption{position:absolute;left:16px;bottom:16px;right:16px;background:#0e1233d9;color:#fff;font-size:14px;padding:8px 14px;border-radius:12px;width:fit-content}
+.hero .wrap{isolation:isolate}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.portrait{order:-1;width:min(100%,320px)}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+<div>
+<blockquote class="prov">“Smooth seas do not make skilful sailors.”</blockquote>
+<h1>Sirineh Daizy Anye</h1>
+<div class="role">Mechatronics Engineer · ASNT NDT Level II Inspector · IRATA Rope Access Technician</div>
+<div class="sub">Robotics, computer vision and AI/automation enthusiast</div>
+<p>None of us knows how long we have: a hundred years, or only a few decades. What we do control is how fully we use the time and talent we're given: to chase our dreams, to make life easier for others, and to leave behind either a change or a blueprint.</p>
+<p>Strength and hard work alone won't get us there, which is why I turned to technology, robotics and AI. Why should anyone risk it all for their daily bread when the work can be done safer and faster? Change is the only constant: you either shape it or get swept away by it. I choose to define the change I want to see.</p>
+<p>Erasmus Mundus (EU4M) Master's student in Mechatronics, between Sweden and France.</p>
+<span class="open"><i></i>Open to robotics PhD positions and research internships, 2027</span>
+<div class="cta"><a class="btn p" href="mailto:daizyanyesirineh@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/sirineh-daizy-anye-848938224">LinkedIn</a><a class="btn" href="#work">See projects</a></div>
+</div>
+<figure class="portrait"><img src="img/graduation.jpg" width="715" height="1400" alt="Sirineh Daizy Anye in graduation gown, University of Buea"><figcaption>B.Tech Mechatronics graduate, University of Buea</figcaption></figure>
+</div></header>
+
+<style>
+.figs{background:var(--cob2)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.figs b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(32px,4vw,46px);color:var(--cob);line-height:1}
+:root[data-theme=dark] .figs b{color:#aeb6ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .figs b{color:#aeb6ff}}
+.figs span{color:var(--soft);font-size:15px}
+.figs .band{padding-block:36px}
+@media(max-width:720px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="figs band" aria-label="At a glance"><div class="wrap">
+<div><b>13</b><span>countries my studies, work, training and travels have taken me to</span></div>
+<div><b>2 yrs</b><span>offshore NDT inspection and IRATA rope access</span></div>
+<div><b>5</b><span>NDT methods certified to ASNT Level II</span></div>
+<div><b>5</b><span>industrial robot brands worked with: ABB, FANUC, Stäubli, Epson, UR</span></div>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(24px,3vw,40px);border-radius:20px;background:var(--cob);color:#fff;margin-bottom:56px}
+.feat h3{font-size:clamp(28px,3.4vw,40px);margin:10px 0 14px}
+.feat p{color:#dfe3ff;margin:0 0 12px}
+.tag{display:inline-block;font-size:14px;padding:4px 12px;border-radius:999px;background:var(--hot);color:#1a0d06;font-weight:600}
+.stack-tools{font-size:14.5px;color:var(--soft);margin:0 0 14px}
+.feat .stack-tools{color:#c3c9ff}
+.feat dl{margin:0;display:grid;gap:14px}
+.crpics{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:10px;margin-bottom:22px}.crpics figure{margin:0;position:relative}.crpics .big{grid-row:span 2}.crpics img{display:block;width:100%;height:100%;min-height:140px;object-fit:cover;border-radius:12px}.crpics .big img{min-height:300px}.crpics figcaption{position:absolute;left:8px;bottom:8px;right:8px;width:fit-content;font-size:13px;line-height:1.3;background:#0e1233d9;color:#fff;padding:5px 10px;border-radius:8px}
+.feat dt{font-weight:600;color:#fff}
+.feat dd{margin:2px 0 0;color:#dfe3ff}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 48px;padding:32px 0;border-top:1px solid var(--rule)}
+.proj h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:8px}
+.proj .where{color:var(--soft);font-size:15px}
+.proj .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.proj h4{margin:0 0 4px;font-size:15px;color:var(--cob)}
+:root[data-theme=dark] .proj h4{color:#aeb6ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .proj h4{color:#aeb6ff}}
+.proj .cols p{margin:0;font-size:15.5px}
+.pm{display:flex;gap:10px;overflow-x:auto;margin-top:18px;padding-bottom:4px;scroll-snap-type:x mandatory}.pm figure{margin:0;flex:none;scroll-snap-align:start}.pm img,.pm video{display:block;height:220px;width:auto;border-radius:12px;background:var(--cob2)}.pm figcaption{font-size:13.5px;color:var(--soft);margin-top:5px;max-width:30ch}
+@media(max-width:860px){.feat,.proj,.proj .cols{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work"><div class="wrap">
+<h2>Selected projects</h2>
+<p class="lede">Each project shows the problem, what I built and what came out of it. The first is my current Master's work.</p>
+
+<article class="feat">
+<div>
+<span class="tag">Ongoing · SUPMICROTECH-ENSMM</span>
+<h3>Continuum robot for endoluminal exploration</h3>
+<p class="stack-tools">ROS 2 · EtherCAT real-time cabinet · NDI Aurora electromagnetic tracking · motorised rod actuation</p>
+<p>Continuum robots bend along their whole length, so they can follow curved passages where rigid-link arms can't go, which makes them promising for minimally invasive applications such as surgery, as well as inspection inside machinery. The catch is that their shape is hard to know and hard to control.</p>
+</div>
+<div class="featr"><div class="crpics"><figure class="big"><img src="img/cr-rig.jpg" width="1200" height="900" loading="lazy" alt="Motorised rod-actuation unit on an optical table beside an open EtherCAT control cabinet"><figcaption>The actuation unit and its EtherCAT real-time cabinet</figcaption></figure><figure><img src="img/cr-aurora.jpg" width="1200" height="900" loading="lazy" alt="NDI Aurora electromagnetic tracking system units on a bench"><figcaption>NDI Aurora electromagnetic tracker</figcaption></figure><figure><img src="img/cr-ur5e.jpg" width="900" height="1200" loading="lazy" alt="UR5e cobot on a mobile stand beside 3D-printed continuum robot segments"><figcaption>UR5e cobot and continuum robot prototypes in the lab</figcaption></figure></div>
+<dl>
+<div><dt>What I'm building</dt><dd>Not just ROS 2 control of the motors: the whole robot as one synchronised ROS 2 system running in real time, with the motorised rod-actuation unit driven through an EtherCAT real-time cabinet.</dd></div>
+<div><dt>How it's sensed</dt><dd>NDI Aurora electromagnetic tracking gives the tip position, closing the loop between commanded and measured motion.</dd></div>
+<div><dt>Why it matters to me</dt><dd>It links my two worlds: precise robot control and reaching inspection targets that people can only reach on ropes.</dd></div>
+</dl></div>
+</article>
+
+<div id="plist"></div>
+</div></section>
+
+<style>
+.lab{background:#0e1233;color:#fff}
+.lab .lede{color:#cfd5ff}
+.lgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:12px;grid-auto-flow:dense}
+.lgrid figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#1e2a9c}
+.lgrid img,.lgrid video{display:block;width:100%;height:100%;object-fit:cover}
+.lgrid .tall{grid-row:span 2}.lgrid .wide{grid-column:span 2}
+.lgrid figcaption{position:absolute;left:10px;bottom:10px;right:10px;width:fit-content;font-size:13.5px;line-height:1.3;background:#0e1233d9;padding:6px 10px;border-radius:8px}
+@media(max-width:860px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:180px}}
+</style>
+<section class="band lab" id="lab"><div class="wrap">
+<h2>In the lab</h2>
+<p class="lede">The robots, cells and workshops I've trained and built on across Sweden, France and Ireland.</p>
+<div class="lgrid">
+<figure class="tall"><video src="img/staubli.mp4" poster="img/staubli-poster.jpg" autoplay muted loop playsinline aria-label="Video of a yellow Stäubli industrial robot arm moving in its cell"></video><figcaption>Stäubli arm in motion</figcaption></figure>
+<figure class="tall"><img src="img/lab-poster.jpg" width="900" height="1200" loading="lazy" alt="Sirineh in a red dress standing beside her research poster"><figcaption>Presenting a research poster</figcaption></figure><figure class="wide"><img src="img/lab-demo.jpg" width="1200" height="900" loading="lazy" alt="Sirineh presenting a digital twin on screen to lecturers and visitors in an industrial lab"><figcaption>Presenting our ASSAR symbiotic-cell digital twin to lecturers, our EU4M coordinator and visitors</figcaption></figure><figure class="tall"><img src="img/lab-fanuc.jpg" width="900" height="1200" loading="lazy" alt="Yellow FANUC robot arm in a glass-walled cell"><figcaption>FANUC cell</figcaption></figure><figure class="wide"><img src="img/lab-abb.jpg" width="1200" height="900" loading="lazy" alt="Two Epson industrial robots in a cell beside a conveyor"><figcaption>Epson robots in a production cell</figcaption></figure><figure class="tall"><img src="img/lab-staubli.jpg" width="900" height="1200" loading="lazy" alt="Yellow Stäubli six-axis robot arm on a workbench"><figcaption>Stäubli six-axis arm</figcaption></figure><figure class="wide"><img src="img/lab-workshop.jpg" width="1200" height="800" loading="lazy" alt="Students gathered around lathes in a machine workshop"><figcaption>Machine workshop session</figcaption></figure><figure class="wide"><img src="img/lab-designthinking.jpg" width="1200" height="900" loading="lazy" alt="Small team posing by a wall of sticky notes"><figcaption>Design-thinking session</figcaption></figure>
+</div>
+</div></section>
+
+<style>
+.research{background:var(--cob2)}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.funnel div{height:46px;margin:0 auto 8px;border-radius:8px;background:var(--cob);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px;text-align:center;padding:0 8px}
+.funnel div:last-child{background:var(--hot);color:#1a0d06}
+.rlist{display:grid;gap:22px}
+.rlist h3{font-size:20px;margin-bottom:6px}
+.rlist p{margin:0;color:var(--soft);font-size:15.5px}
+@media(max-width:860px){.rgrid{grid-template-columns:1fr}}
+</style>
+<section class="band research" id="research"><div class="wrap">
+<h2>Research and writing</h2>
+<p class="lede">Unpublished academic work from my Master's. The systematic review is the one I'd share as a writing sample.</p>
+<div class="rgrid">
+<div>
+<h3 style="font-size:24px;margin-bottom:8px">Digital twins for predictive maintenance in smart manufacturing</h3>
+<p style="color:var(--soft);margin:0 0 20px">Systematic literature review (PRISMA 2020) across IEEE Xplore, ScienceDirect, ACM and Taylor &amp; Francis, covering 2019–2025, with bibliometric mapping in VOSviewer. Full report available on request.</p>
+</div>
+</div>
+<div class="rlist">
+<div><h3>Socio-technical dilemmas in digital twin adoption</h3><p>Research design for a mixed-method study: a systematic review plus a multiple-case study of 8–12 interviews across four manufacturers, with triangulation and cross-case analysis.</p></div>
+<div><h3>Digitalised heat treatment of steel</h3><p>How AI, advanced sensors and process automation improve mechanical performance, energy efficiency and sustainability.</p></div>
+<div><h3>Industry 4.0, Lean and sustainability</h3><p>Two reports on combining production philosophies, simulation and Lean thinking for operational excellence.</p></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.field{background:#121a6e;color:#fff}
+.field .lede{color:#cfd5ff}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.field ul{margin:0;padding-left:20px;display:grid;gap:12px}
+.field h3{font-size:24px;margin-bottom:6px}
+.field .meta{color:#cfd5ff;margin:0 0 18px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 22px}
+.chips span{padding:6px 12px;border-radius:999px;background:#ffffff1a;font-size:14.5px}
+.fpics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:26px}.fpics figure{margin:0}.fpics img{display:block;width:100%;height:200px;object-fit:cover;border-radius:14px}.fpics figcaption{font-size:13.5px;color:#cfd5ff;margin-top:6px}
+.field .fstrip img{height:260px}.field .fstrip figure{display:table}.field .fstrip figcaption{display:table-caption;caption-side:bottom;max-width:none}.field .fstrip figcaption{color:#cfd5ff}
+.field h4{margin:0 0 4px;font-size:15px;color:#ffb39c}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr}}
+</style>
+<section class="band field" id="field"><div class="wrap">
+<h2>Field work: offshore inspection</h2>
+<p class="lede">Before my Master's I spent two years inspecting oil and gas installations off Cameroon, often hanging from a rope. It is why I care about robots for inspection.</p>
+<div class="fgrid">
+<div>
+<h3>NDT Level II Technician, Rope Access Level I, Assistant Engineer</h3>
+<p class="meta">Binde NDT &amp; Engineering Services, Douala, Cameroon · Aug 2023 – Jul 2025</p>
+<ul>
+<li>Ran Level II inspection campaigns to ASNT standards on offshore structural components, pipework and pressure vessels.</li>
+<li>Cleared Addax Petroleum's Echo and Juliet flare systems for commissioning by inspecting ignition panels, structural welds and riser connections.</li>
+<li>Inspected the coating and signed off the structural integrity of COTCO's helideck.</li>
+<li>Reached flare booms, derricks and confined spaces by IRATA rope access where no fixed access existed.</li>
+<li>Kept inspection reports, material traceability records and defect registers in order across concurrent projects.</li>
+</ul>
+<div style="margin-top:28px"><h4>Methods</h4>
+<div class="chips"><span>Ultrasonic (UT)</span><span>Magnetic particle (MPI)</span><span>Penetrant (PT)</span><span>Eddy current (ET)</span><span>Radiography (RT)</span><span>Visual (VT)</span></div>
+<h4>Clients served</h4>
+<div class="chips"><span>COTCO</span><span>Addax Petroleum</span><span>Perenco</span><span>Bureau Veritas</span><span>Borr Drilling</span><span>GDC</span></div>
+<h4>Safety certified</h4>
+<div class="chips"><span>IRATA Rope Access Level I</span><span>OPITO BOSIET</span><span>Confined space</span><span>H2S awareness</span></div></div>
+</div>
+<div>
+<div class="fpics"><figure><img src="img/ndt-tank.jpg" width="756" height="639" loading="lazy" alt="Sirineh on a ladder inspecting a blue steel tank"><figcaption>On the job: tank inspection</figcaption></figure><figure><img src="img/f-rope1.jpg" width="480" height="1000" loading="lazy" alt="Sirineh suspended on ropes in a training tower"><figcaption>IRATA Level 1 training, Height Works Nigeria, 2024</figcaption></figure><figure><img src="img/f-bosiet.jpg" width="731" height="1100" loading="lazy" alt="Sirineh in a survival suit, helmet and lifejacket beside the training pool"><figcaption>BOSIET and HUET, Charkins Maritime and Offshore Safety Centre, Nigeria, 2024</figcaption></figure><figure><img src="img/f-huet2.jpg" width="1100" height="731" loading="lazy" alt="Sirineh in a helmet inside a submerged helicopter escape simulator"><figcaption>Helicopter underwater escape drill</figcaption></figure><figure><img src="img/f-charkin.jpg" width="619" height="1100" loading="lazy" alt="Sirineh with three trainees in orange coveralls by a life-saving rules board"><figcaption>Firefighting training alongside BOSIET, Nigeria</figcaption></figure><figure><img src="img/boat-crew.jpg" width="720" height="955" loading="lazy" alt="Sirineh in a life jacket on a boat with the crew"><figcaption>Boat transfer to the JMC 3337 tank inspection and confined-space job</figcaption></figure></div>
+
+</div>
+</div>
+
+<div class="strip scroll fstrip" style="margin-top:36px" aria-label="More field photos"><figure><img src="img/f-hw-hang.jpg" width="480" height="1000" loading="lazy" alt="Sirineh hanging on ropes during a rope-access rescue exercise"><figcaption>Rope-to-rope rescue practice, Height Works</figcaption></figure><figure><img src="img/f-hw-rope.jpg" width="480" height="1000" loading="lazy" alt="Sirineh in full rope-access harness at the training tower"><figcaption>Kitted up for IRATA Level 1</figcaption></figure><figure><img src="img/f-hw-group.jpg" width="1020" height="459" loading="lazy" alt="Rope-access trainees lined up in harnesses"><figcaption>IRATA Level 1 cohort, Height Works Nigeria</figcaption></figure><figure><img src="img/f-huet-swim.jpg" width="1080" height="718" loading="lazy" alt="Sirineh swimming in a survival suit and helmet"><figcaption>Sea survival drill, BOSIET</figcaption></figure><figure><img src="img/f-barge-team.jpg" width="1080" height="810" loading="lazy" alt="Inspection team in hard hats around a confined-space rescue tripod on a barge deck"><figcaption>Confined-space entry set-up on a barge deck</figcaption></figure><figure><img src="img/f-harbour.jpg" width="810" height="1080" loading="lazy" alt="Sirineh in a raincoat and hard hat on a quay in the rain, boats behind"><figcaption>Waiting at the quay before a transfer</figcaption></figure><figure><img src="img/c-weld.jpg" width="756" height="1008" loading="lazy" alt="Sirineh in blue coveralls carrying out magnetic particle inspection on a welded steel basket"><figcaption>Magnetic particle inspection on a welded offshore basket</figcaption></figure><figure><img src="img/f-corrosion1.jpg" width="336" height="298" loading="lazy" alt="Corroded steel beams under an offshore deck"><figcaption>Corrosion found during a structural inspection</figcaption></figure><figure><img src="img/f-corrosion2.jpg" width="336" height="304" loading="lazy" alt="Coating breakdown and rust on steel members"><figcaption>Coating breakdown on deck steelwork</figcaption></figure></div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0}
+.strip{display:flex;overflow-x:auto;gap:14px;margin:0 0 36px;padding-bottom:6px;scroll-snap-type:x mandatory}.strip figure{margin:0;flex:none;scroll-snap-align:start}.strip img{display:block;height:300px;width:auto;border-radius:14px}.strip figcaption{font-size:14px;color:var(--soft);margin-top:6px;max-width:28ch}
+@media(max-width:600px){.strip img{height:230px}}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:18px 0;border-top:1px solid var(--rule)}
+.row .d{color:var(--soft);font-size:15px;padding-top:2px}
+.row h3{font-size:20px;margin-bottom:4px}
+.row .lg{height:34px;width:auto;vertical-align:middle;margin-right:10px;background:#fff;border-radius:6px;padding:2px}
+.row p{margin:0;color:var(--soft);font-size:15.5px}
+.row.edu h3::after{content:"Education";margin-left:10px;font:600 13px Inter;padding:3px 10px;border-radius:999px;background:var(--cob);color:#fff;vertical-align:middle}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="path"><div class="wrap">
+<h2>Path so far</h2>
+<p class="lede">From workshop floors in Douala to robotics labs in Sweden and France.</p>
+<div class="strip scroll" aria-label="B.Tech photos">
+<figure><img src="img/c-defence.jpg" width="825" height="1100" loading="lazy" alt="Sirineh presenting her industrial experience report to a class"><figcaption>Defending my Horizon 7 internship report, Feb 2023</figcaption></figure>
+<figure><img src="img/c-labwrite.jpg" width="1040" height="780" loading="lazy" alt="Five students in hard hats taking notes at a lab bench"><figcaption>Electrical lab practicals, College of Technology</figcaption></figure>
+<figure><img src="img/c-panel.jpg" width="780" height="1040" loading="lazy" alt="Sirineh in tan coveralls operating a training panel"><figcaption>Refrigeration and controls lab</figcaption></figure>
+<figure><img src="img/c-cotgroup.jpg" width="1040" height="780" loading="lazy" alt="Class group in coveralls and hard hats outside a workshop"><figcaption>With my class, College of Technology</figcaption></figure>
+<figure><img src="img/defence-day.jpg" width="768" height="1024" loading="lazy" alt="Sirineh smiling in front of the Class of 2023 B.Tech project defence banner"><figcaption>B.Tech project defence day, 2023</figcaption></figure>
+<figure><img src="img/name-on-list.jpg" width="768" height="1024" loading="lazy" alt="Sirineh pointing at her name on the Class of 2023 list"><figcaption>My name on the Class of 2023 list</figcaption></figure>
+<figure><img src="img/class-2023.jpg" width="768" height="1024" loading="lazy" alt="Five graduates in Class of 2023 sashes in front of the defence banner"><figcaption>"Batch of Resilience", Class of 2023</figcaption></figure>
+
+<figure><img src="img/p-build.jpg" width="1080" height="810" loading="lazy" alt="Sirineh and two teammates in hi-vis vests assembling a frame prototype"><figcaption>Building a prototype with my team, Cameroon</figcaption></figure>
+<figure><img src="img/p-workshop.jpg" width="780" height="1040" loading="lazy" alt="Sirineh with two colleagues in coveralls and hard hats in a workshop"><figcaption>Workshop days in coveralls</figcaption></figure>
+<figure><img src="img/workshop-crew.jpg" width="1024" height="768" loading="lazy" alt="A group in blue work coveralls giving thumbs up"><figcaption>Workshop crew, Cameroon</figcaption></figure>
+
+<figure><img src="img/p-eu4m-banner.jpg" width="900" height="1200" loading="lazy" alt="Sirineh beside the EU4M Mechatronic Engineering banner"><figcaption>EU4M General Assembly and graduation, Gijón</figcaption></figure>
+<figure><img src="img/p-oviedo.jpg" width="1200" height="900" loading="lazy" alt="Sirineh with a lecturer next to a Universidad de Oviedo lectern"><figcaption>At the EU4M General Assembly, Universidad de Oviedo</figcaption></figure>
+</div>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.skills{background:var(--cob2)}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
+.sgrid h3{font-size:19px;margin-bottom:10px}
+.sgrid .chips span{background:var(--bg);color:var(--ink);border:1px solid var(--rule)}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sgrid{grid-template-columns:1fr}}
+</style>
+<section class="band skills" id="skills"><div class="wrap">
+<h2>Skills and tools</h2>
+<p class="lede">What I've used on real projects, grouped by where it fits.</p>
+<div class="sgrid" id="sgrid"></div>
+</div></section>
+
+<style>
+.bgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}
+.ev img{display:block;width:calc(100% + 48px);margin:-24px -24px 18px;height:240px;object-fit:cover;border-radius:16px 16px 0 0}
+.ev{padding:24px;border-radius:16px;background:var(--cob2)}
+.ev .when{font-size:14px;color:var(--soft)}
+.ev h3{font-size:21px;margin:6px 0 4px}
+.ev .at{font-size:15px;color:var(--soft);margin:0 0 10px}
+.ev p{margin:0;font-size:15.5px}
+.vol{margin-top:40px}
+.vol h3{font-size:24px;margin-bottom:14px}
+.vol ul{margin:0;padding-left:20px;display:grid;gap:10px;max-width:80ch}
+@media(max-width:760px){.bgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="beyond"><div class="wrap">
+<h2>Beyond engineering</h2>
+<p class="lede">International programmes and volunteering, where I learned to build things with people from very different places.</p>
+<div class="bgrid" id="bgrid"></div>
+<div class="strip scroll" style="margin-top:28px" aria-label="Programme photos"><figure><img src="img/e-bis-theatre.jpg" width="1200" height="900" loading="lazy" alt="Large group of BIS'26 participants in front of the National Theatre in Iași"><figcaption>BIS'26 cohort at the National Theatre, Iași</figcaption></figure><figure><img src="img/e-bis-group.jpg" width="1200" height="900" loading="lazy" alt="BIS'26 working group in a seminar room"><figcaption>My BIS'26 working group</figcaption></figure><figure><img src="img/e-ing-booth.jpg" width="1200" height="800" loading="lazy" alt="INGENIUM participants holding the INGENIUM logo sign"><figcaption>INGENIUM, Munster Technological University</figcaption></figure><figure><img src="img/e-ing-pitch.jpg" width="1200" height="900" loading="lazy" alt="Team presenting a pitch slide to an audience"><figcaption>Pitch day at INGENIUM</figcaption></figure><figure><img src="img/e-ing-mtu.jpg" width="1200" height="800" loading="lazy" alt="Large group of students in an MTU workshop hall"><figcaption>INGENIUM cohort at MTU</figcaption></figure></div>
+<div class="vol">
+<h3>Volunteering and outreach</h3>
+<div class="strip scroll" style="margin-bottom:22px"><figure><img src="img/v-uvlab.jpg" width="1000" height="750" loading="lazy" alt="Sirineh with members of the Unmanned Vehicles Association in their lab"><figcaption>UV Association, Buea</figcaption></figure><figure><img src="img/v-t4t.jpg" width="540" height="567" loading="lazy" alt="Four volunteers in orange vests jumping for joy"><figcaption>Teens-4-Teens volunteers</figcaption></figure><figure><img src="img/v-digital.jpg" width="1040" height="780" loading="lazy" alt="Sirineh with participants at the Cameroon Digital Skills Campaign 2021 banner"><figcaption>Cameroon Digital Skills Campaign 2021</figcaption></figure><figure><img src="img/v-mcfm.jpg" width="825" height="1100" loading="lazy" alt="Sirineh at the Mount Cameroon FM radio station"><figcaption>At Mount Cameroon FM, Buea</figcaption></figure></div>
+<ul>
+<li><b>UV (Unmanned Vehicles) Association, Buea.</b> Auditor and Assistant Secretary since its launch, for a youth group promoting robotics, AI, drones and drone piloting. I audited its activities and records and supported its administration.</li>
+<li><b>Teens-4-Teens Community.</b> Volunteer on its national campaign to protect children's safety and integrity.</li>
+<li><b>Cameroon Digital Skills Campaign, 3rd edition (2021).</b> Took part in the campaign on digital skills for youth employability and entrepreneurship.</li>
+<li><b>Assistant Secretary General, COTECHSA 2022</b>, the College of Technology students' association, University of Buea.</li>
+<li><b>Facilitator and MC, METECHSA Conference 2023</b>, the mechanical engineering students' second-edition conference, College of Technology.</li>
+<li><b>Outreach.</b> Encouraged young people in Douala and Buea toward 3D printing, modelling and robotics training with Manlab and the UV Association.</li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.life{background:var(--cob2)}
+.cty{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-bottom:40px}.cty div{background:var(--bg);border-radius:14px;padding:16px 18px}.cty b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:22px;margin-bottom:4px}.cty span{font-size:15px;color:var(--soft)}
+#lb{position:fixed;inset:0;z-index:50;background:#05071ef2;display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:20px;cursor:zoom-out}#lb.on{display:flex}#lb img,#lb video{max-width:94vw;max-height:84vh;width:auto;height:auto;border-radius:10px;filter:brightness(1.08) contrast(1.04)}#lb p{color:#fff;margin:0;font-size:15px;text-align:center;max-width:70ch}#lb button{position:absolute;top:14px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#ffffff22;color:#fff;font-size:22px;cursor:pointer}
+main img,figure img,figure video{cursor:zoom-in}
+.gal{columns:4 220px;column-gap:14px;margin-bottom:36px}
+.gh{font-size:22px;margin:8px 0 16px}
+.ctry{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;align-items:center;margin:0 0 24px}.ctry b{font-family:"Space Grotesk",Inter,sans-serif;font-size:56px;line-height:1;color:var(--hot)}.ctry span{color:var(--soft)}.ctry ul{grid-column:1/-1;list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.ctry li{background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:8px 14px;font-weight:600}.ctry small{display:block;font-weight:400;color:var(--soft);font-size:13.5px}
+.gal figure{margin:0 0 16px;break-inside:avoid}
+.gal img{display:block;width:100%;height:auto;border-radius:14px}
+.gal figcaption{font-size:14.5px;color:var(--soft);margin-top:6px}
+</style>
+<section class="band life" id="life"><div class="wrap">
+<h2>Life outside the lab</h2>
+
+<p class="lede">Across thirteen countries and counting, I say yes to climbing walls, karting tracks, libraries, galleries and a good night out with new friends.</p>
+<h3 class="gh">Where I've been</h3>
+<div class="cty" id="cty"></div>
+<h3 class="gh">For fun: climbing, karting, bowling, anything with a bit of adrenaline</h3>
+<div class="gal" id="gal-fun"></div>
+<h3 class="gh">Places that stayed with me</h3>
+<div class="ctry"><b>7</b><span>countries I've lived, studied, trained or worked in</span>
+<ul><li>Cameroon <small>home, B.Tech, offshore work</small></li><li>Nigeria <small>IRATA, BOSIET and HUET training</small></li><li>Sweden <small>EU4M Year 1, Skövde</small></li><li>France <small>EU4M Year 2, Besançon · Paris</small></li><li>Spain <small>EU4M General Assembly, Gijón</small></li><li>Ireland <small>INGENIUM Summer School, Cork</small></li><li>Romania <small>BEST Symposium, Iași</small></li></ul></div>
+<div class="gal" id="gal-go"></div>
+</div></section>
+
+<style>
+footer{background:var(--cob);color:#fff}
+footer h2{font-size:clamp(36px,5vw,60px)}
+footer p{color:#dfe3ff;max-width:56ch}
+.contact{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.cbox{display:grid;gap:12px}
+.cbox a,.cbox button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:0 20px;border-radius:14px;background:#ffffff14;color:#fff;text-decoration:none;font:500 16px Inter;border:1px solid #ffffff30;cursor:pointer;text-align:left;width:100%}
+.cbox a:hover,.cbox button:hover{background:#ffffff26}
+.cbox a:focus-visible,.cbox button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.cbox small{color:#c3c9ff;font-size:14px}
+.fine{margin-top:56px;padding-top:20px;border-top:1px solid #ffffff30;font-size:14px;color:#c3c9ff;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+<div class="contact">
+<div>
+<h2>Let's build something that reaches further.</h2>
+<p>I'm looking for a fully funded PhD in robotics from 2027, especially soft and continuum robots, inspection robotics and digital twins, and for research internships in the same areas. I'm a native English speaker with professional French.</p>
+</div>
+<div class="cbox">
+<button id="copy" type="button"><span>daizyanyesirineh@gmail.com</span><small id="copied">Copy</small></button>
+<a href="https://linkedin.com/in/sirineh-daizy-anye-848938224"><span>LinkedIn profile</span><small>Open</small></a>
+<a href="#top"><span>Back to top</span><small>↑</small></a>
+</div>
+</div>
+<div class="fine"><span>© 2026 Sirineh Daizy Anye</span><span>Skövde, Sweden · Besançon, France · Douala, Cameroon</span></div>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const projects=[
+{m:[["v","s-twin",1280,714,"Screen recording of the Simumatik digital twin running beside the CODESYS PLC program","The digital twin running with the PLC program"],["i","s-twin",1200,605,"Simumatik model of the sorting line: conveyors, pushers, six bins, a camera and a robot arm","The sorting line in Simumatik"],["i","s-sfc",1200,460,"CODESYS sequential function chart with one branch per sorting result and error handling","PLC logic as a sequential function chart"],["i","s-cm-mobilenet",1050,900,"Confusion matrix for MobileNetV2 on virtual images, 99.88 percent test accuracy","MobileNetV2: 99.88% test accuracy"],["i","s-cm-efficientnet",1050,900,"Confusion matrix for EfficientNetB0 on virtual images, 99.76 percent test accuracy","EfficientNetB0: 99.76% test accuracy"]],t:"Digital twin-based intelligent sorting system",w:"University of Skövde · 2025–26",s:"Simumatik · CODESYS (SFC) · ABB RobotStudio · OPC UA · Python · PyTorch",c:"Commission an industrial sorting line and prove it works before any hardware is built.",b:"A digital twin of the full line in Simumatik, linked to CODESYS PLC logic and ABB RobotStudio over OPC UA, plus a vision stage that classifies objects for sorting.",r:"Trained and compared MobileNetV2, VGG16, EfficientNetB0 and ResNet50 on five object classes. On virtual test images MobileNetV2 reached 99.88% and EfficientNetB0 99.76% accuracy, and the whole line was validated virtually, with error states and recovery built into the PLC sequence."},
+{t:"ASSAR symbiotic human–robot production cell",w:"ASSAR Industrial Innovation Arena, Skövde · team project",s:"ABB IRB6620 & IRB120 · cobot · Siemens & ABB PLCs · RobotStudio · Simumatik",c:"Build a cell where two industrial robots, a cobot and conveyors share work with human operators.",b:"PLC control logic on Siemens and ABB controllers, robot motion sequences, and cobot–human interaction workflows.",r:"The cell was validated first as a digital twin in Simumatik, then commissioned live on the hardware."},
+{m:[["i","pc-bench",1100,824,"EA PSB 10060-120 power supply stacked above an EA ELR 10080-120 electronic load","The programmable supply and electronic load"],["i","pc-dut",1200,900,"Deltaco 90 W converter with its voltage display reading 19.0","Device under test: Deltaco SDR-90WDU"]],t:"Automated power converter characterisation platform",w:"University of Skövde · 2025–26",s:"MATLAB · LabVIEW (VISA, SCPI) · EA PSB 10060-120 supply · EA ELR 10080-120 electronic load",c:"Characterising a DC/DC converter by hand is slow and needs an expert at the bench.",b:"Established serial communication with the instruments using SCPI commands in LabVIEW, then built an end-to-end test framework in MATLAB with a GUI for non-experts, live progress and automatic logging.",r:"Automated efficiency, line- and load-regulation tests on a DELTACO SDR 90WDU and reproduced datasheet-style curves from the data."},
+{t:"5-axis CAM for an aerospace component",w:"University of Skövde",s:"Siemens NX CAM",c:"Produce a complete, machine-ready process for an aerospace part.",b:"Setup, tool selection, roughing, semi-finishing, finishing and drilling, then machine simulation and post-processing.",r:"A simulated, post-processed 5-axis program ready for the CNC."},
+{m:[["i","c-bigprinter",1100,619,"Large aluminium-frame 3D printer under construction","Large-format printer frame"],["i","c-printer-cad",1100,825,"SolidWorks model of the large-format 3D printer","Printer modelled in SolidWorks"],["i","c-printer",619,1100,"Desktop 3D printer with an orange print head","Desktop printer in the lab"],["i","c-soap-cad",1080,607,"SolidWorks model of a wooden soap-cutting machine","Soap-cutter mechanism design"]],t:"Large-format 3D printer and soap-cutter design",w:"The Manufacturing Laboratory (Manlab), Douala · 2021",s:"SolidWorks · SketchUp · aluminium extrusion · 3D printing",c:"Help a small maker lab build its own large-format 3D printer and design low-cost machines for local producers.",b:"Modelled the printer frame, gantry and print volume in SolidWorks, helped assemble the aluminium frame, and designed the mechanism of a soap-cutting machine.",r:"A working printer build and a complete soap-cutter design: my first taste of taking a machine from CAD to metal."},
+{m:[["v","c-grind",960,540,"Sirineh cutting steel sections with a grinder on the workshop floor","Cutting steel on the shop floor"],["i","c-shelf",825,1100,"Welded square-tube steel shelving unit","A welded shelving frame"],["i","c-torch",780,1040,"Instructor demonstrating an oxyacetylene torch to Sirineh","Oxyacetylene cutting training"]],t:"Steel fabrication and welding",w:"Horizon 7 Company Ltd, Douala · 2022",s:"Arc welding · oxy-fuel cutting · lathe, drill and mill · fabrication",c:"Learn to turn drawings into real steel parts in a working fabrication shop.",b:"Cut, ground and welded steel sections, operated lathe, drilling and milling machines, and helped fabricate frames and structures under a machinist's supervision.",r:"Hands-on fabrication skills that I later reported on and defended as my B.Tech industrial experience (COT 310)."},
+{t:"Optimisation of a constrained cantilever beam",w:"University of Skövde",s:"Hooke–Jeeves · BFGS",c:"Find the best beam design under structural constraints.",b:"Applied a direct-search method (Hooke–Jeeves) and a quasi-Newton method (BFGS) to the constrained problem.",r:"An optimised design and a side-by-side comparison of how the two algorithms behave."},
+{m:[["v","c-stair",848,480,"Stair-climbing robot prototype driving up a cardboard staircase","The prototype climbing stairs"],["i","c-tracked-cad",1100,619,"SolidWorks assembly of a tracked robot with flipper arms","Tracked UGV assembly in SolidWorks"]],t:"Stair-climbing robotic vehicle",w:"B.Tech design project, College of Technology, University of Buea · 2023",s:"SolidWorks · tracked drive · sensors · embedded control",c:"Build a low-cost ground robot that handles stairs and rough terrain, where wheeled platforms usually fail.",b:"Designed a tracked vehicle with flipper arms in SolidWorks, then built a working prototype with sensors for navigation.",r:"The prototype climbed a test staircase on video. My first full mechatronics build: mechanics, electronics and control in one system."},
+{t:"EXACTO Ghost: an unmanned armoured vehicle concept",w:"B.Tech final-year thesis, College of Technology, University of Buea · July 2023",s:"Concept design · unmanned ground vehicles · thermal camouflage · counter-drone systems",c:"Tanks are increasingly targeted on the modern battlefield, so crews and vehicles need better protection.",b:"A research-based concept for an unmanned tank combining stealth (adaptive thermal camouflage), main-battle-tank firepower, a counter-drone module, and the ability to carry and deploy mini drones and UGVs for surveillance.",r:"Thesis written and defended for my B.Tech in Mechanical Engineering."},
+{m:[["i","c-mill-bolts",562,1000,"Sirineh in PPE working on the bolts of a large grinding roller","Loosening roller bolts"],["i","c-mill-torch",562,1000,"Technician preheating a grinding roller with a torch","Roller preheating"],["i","c-mill-harness",562,1000,"Sirineh in a safety harness inside the mill","Harnessed up inside the mill"],["i","c-mill-top",562,1000,"Sirineh in a harness standing on the mill beside the roller assembly","On top of the mill"]],t:"Vertical roller mill maintenance shutdown",w:"Dangote Cement Cameroon, Douala · Sep 2022 · supervised by INOS SARL",s:"Heavy rotating machinery · bearings · bolting",c:"Replace the rollers and roller bearings of a cement mill inside a four-day shutdown, where every hour of downtime costs production.",b:"Removed and refitted grinding rollers, cleaned, lubricated and reassembled bearings, and used a bolt-unscrewing machine to clear T-bolts quickly.",r:"Part of a team that kept the shutdown on schedule under strict safety rules."}
+];
+const med=x=>x[0]==='v'?`<figure><video src="img/${x[1]}.mp4" poster="img/${x[1]}-poster.jpg" autoplay muted loop playsinline aria-label="${esc(x[4])}"></video><figcaption>${esc(x[5])}</figcaption></figure>`:`<figure><img src="img/${x[1]}.jpg" width="${x[2]}" height="${x[3]}" loading="lazy" alt="${esc(x[4])}"><figcaption>${esc(x[5])}</figcaption></figure>`;
+document.getElementById('plist').innerHTML=projects.map(p=>`<article class="proj"><div><h3>${esc(p.t)}</h3><div class="where">${esc(p.w)}</div></div><div><p class="stack-tools">${esc(p.s)}</p><div class="cols"><div><h4>Challenge</h4><p>${esc(p.c)}</p></div><div><h4>What I built</h4><p>${esc(p.b)}</p></div><div><h4>Result</h4><p>${esc(p.r)}</p></div></div>${p.m?`<div class="pm">${p.m.map(med).join("")}</div>`:""}</div></article>`).join('');
+
+const path=[
+{d:"Aug 2025 – now",t:"MSc Mechatronics, EU4M Joint Master's",e:1,p:"University of Skövde, Sweden (Year 1) and SUPMICROTECH-ENSMM, Besançon, France (Year 2). Year 2 focus: industrial and collaborative robots (FANUC, Epson, Stäubli, UR5e, UR5e on a MiR100 base), computer vision and AI, ROS and EtherCAT."},
+{d:"Dec 2024 – Aug 2025",t:"Executive Administrative Assistant",p:"Rig Repairs International, Limbe, Cameroon. Prepared technical bid documents for offshore projects and coordinated between leadership and field teams, alongside my inspection work."},
+{d:"Aug 2023 – Jul 2025",t:"NDT Level II Technician and Assistant Engineer",p:"Binde NDT & Engineering Services, Douala. Offshore inspection and rope access (see Field work)."},
+{l:"logo-ub",d:"Oct 2020 – Jun 2023",t:"B.Tech Mechatronics Engineering",e:1,p:"College of Technology, University of Buea, Cameroon. Control, electronics, robotics, automation, CAD and 3D printing; final-year thesis on EXACTO Ghost, an unmanned armoured vehicle concept."},
+{d:"Sep 2022",t:"Mechanical Technician",p:"Dangote Cement Cameroon, Douala. Vertical roller mill maintenance shutdown."},
+{l:"logo-h7",d:"Aug – Oct 2022",t:"Mechanical Engineering Intern",p:"Horizon 7 Ltd, Douala. Machining on lathe, drilling and milling machines, precision parts and industrial welding."},
+{l:"logo-manlab",d:"Aug – Oct 2021",t:"Engineering Intern, Design and Prototyping",p:"The Manufacturing Laboratory (Manlab), Douala. SolidWorks and SketchUp design, a large-format 3D printer build and a soap-cutting machine mechanism."}
+];
+document.getElementById('tl').innerHTML=path.map(r=>`<div class="row${r.e?' edu':''}"><div class="d">${esc(r.d)}</div><div><h3>${r.l?`<img class="lg" src="img/${r.l}.png" alt="">`:""}${esc(r.t)}</h3><p>${esc(r.p)}</p></div></div>`).join('');
+
+const skills=[
+["Robotics",["ROS","FANUC","Stäubli","Epson","ABB robots","Universal Robots UR5e","MiR100","Cobots","RobotStudio","Continuum robots"]],
+["Automation and control",["Siemens PLC","ABB PLC","CODESYS (SFC)","OPC UA","EtherCAT","LabVIEW","Arduino"]],
+["Digital twins and simulation",["Simumatik","Virtual commissioning","Machine simulation"]],
+["AI and programming",["Python","PyTorch","TensorFlow","MATLAB","Computer vision","Deep learning"]],
+["CAD / CAM",["Siemens NX CAM","SolidWorks","Autodesk Inventor","AutoCAD","SketchUp","3D printing"]],
+["Research methods",["PRISMA 2020","VOSviewer","Case-study design"]],
+["Inspection (ASNT Level II)",["UT","MPI","PT","ET","RT"]],
+["Safety",["IRATA Rope Access L1","OPITO BOSIET","Confined space","H2S awareness"]],
+["Languages",["English, native","French, professional"]],
+["Certificates",["ASNT NDT Level II, Trinity Institute of NDT Technology","IRATA Rope Access L1, Height Works Nigeria (2024)","OPITO BOSIET and HUET, Charkins (2024)","Confined Space Safety","H2S Awareness and Safety","AI and Machine Learning, UV Association (2022)","Leadership Participation Course","Coursera: Introduction to Microsoft Excel (2023)"]]
+];
+document.getElementById('sgrid').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const events=[
+{img:"e-bis-team",alt:"Sirineh and four teammates holding their Promoting mobilities poster",w:"2026 · 12 days",t:"BEST Iași Symposium (BIS'26)",a:"Gheorghe Asachi Technical University of Iași, Romania · BEST and INGENIUM",p:"Co-authored the final research paper with students from eight other countries, feeding a charter of European policy recommendations aligned with the UN SDGs, and presented and defended it. In the team challenge we built an egg-launching catapult against the clock, with no manual; the egg landed intact."},
+{img:"e-ing-sim",alt:"Sirineh in front of a ship bridge simulator screen",w:"2026 · 5 days",t:"INGENIUM Senior Summer School",a:"Munster Technological University, Ireland",p:"Master's and PhD teams from across Europe on industry-led challenges. My team worked on barriers to electric vehicle adoption using design thinking, and pitched our solution without slides. We also visited the National Maritime College of Ireland's simulators."}
+];
+document.getElementById('bgrid').innerHTML=events.map(e=>`<div class="ev">${e.img?`<img src="img/${e.img}.jpg" loading="lazy" alt="${esc(e.alt)}">`:""}<div class="when">${esc(e.w)}</div><h3>${esc(e.t)}</h3><p class="at">${esc(e.a)}</p><p>${esc(e.p)}</p></div>`).join('');
+
+const gal=[
+["h-climb",900,1200,"Climbing wall: up I go","Sirineh climbing a purple indoor climbing wall","fun"],
+["h-ropes",900,1200,"High-ropes course under the neon","Sirineh on a high-ropes pillar course lit in pink","fun"],
+["h-vr",900,1200,"VR motorbike racing","Sirineh wearing a VR headset on a motorbike simulator","fun"],
+["h-kart",1200,900,"Suiting up for karting","Group in balaclavas and helmets before a karting race","fun"],
+["h-bowl",675,1200,"Bowling night","Sirineh on a bowling lane under blue light","fun"],
+["h-lions",900,1200,"Always in Indomitable Lions colours","Sirineh in a Cameroon football jersey at an event backdrop","fun"],
+["h-hammock",900,1200,"BEST Iași cultural night at a villa outside the city","Sirineh in a Cameroon jersey sitting in a hammock at night","go"],
+["style",768,1024,"Style is part of how I show up","Sirineh posing in a colourful printed dress","fun"],
+["t-paris",900,1200,"Paris","Sirineh in front of the Eiffel Tower","go"],
+["t-stockholm",1200,900,"Stockholm","Sirineh by the water in Stockholm","go"],
+["t-library",900,1200,"The library in Iași","Sirineh standing in an ornate wood-panelled library","go"],
+["t-aula",900,1200,"A grand auditorium, Iași","Sirineh looking over a gilded auditorium from a balcony","go"],
+["t-art",900,1200,"Art up close","Sirineh looking at paintings in a gallery","go"],
+["museum",1050,1400,"A museum visit in Besançon","Sirineh in an orange dress between two large framed paintings","go"],
+["t-laboral",904,1200,"Universidad Laboral, Gijón","Sirineh on the steps of a domed stone building","go"],
+["t-gijon",900,1200,"Sunset at the marina, Gijón","Sirineh leaning on a railing at a marina at sunset","go"],
+["t-beach",900,1200,"San Lorenzo beach, Gijón","Sirineh seen from behind looking over a beach","go"],
+["t-avenue",900,1200,"Tree-lined walks, Romania","Sirineh with arms wide on a tree-lined road","go"],
+["t-snow",900,1200,"First proper snow","Sirineh on a tyre swing in the snow","go"],
+["l-style2",675,1200,"Colour, always","Sirineh in bright sunglasses and a plum top","fun"],
+["l-style3",675,1200,"Dressed up, no reason needed","Sirineh in a plum top and orange skirt in an armchair","fun"],
+["l-skovde",888,1200,"Campus courtyard, Skövde","Sirineh sitting at a table outside a brick campus building","go"],
+["skovde-welcome",1050,1400,"Welcome day at the University of Skövde","Sirineh on the lawn at the University of Skövde","go"],
+["balthazar",1400,788,"Balthazar Science Center stand, Skövde","Sirineh and classmates at a science festival table","go"],
+["train-sweden",1050,1400,"Catching trains across Sweden","Sirineh on an underground train platform","go"],
+["skovde-campus",1050,1400,"Autumn on campus in Skövde","Sirineh on a tree-lined campus path","go"],
+["seaside",756,1008,"Slow afternoons by the sea","Sirineh sitting by the water","go"]
+];
+const ctys=[["Cameroon","Home. B.Tech in Buea, internships in Douala, two years of offshore inspection."],["Nigeria","IRATA rope access at Height Works, BOSIET and HUET at Charkins, 2024."],["Sweden","EU4M Year 1 at the University of Skövde: digital twins, PLCs, vision."],["France","EU4M Year 2 at SUPMICROTECH-ENSMM, Besançon: continuum robots."],["Spain","EU4M General Assembly and graduation, Gijón."],["Ireland","INGENIUM Senior Summer School, Munster Technological University."],["Romania","BEST Iași Symposium (BIS'26), Iași."],["Germany","Berlin, Frankfurt and Karlsruhe."],["Denmark","Copenhagen."],["Norway","Oslo."],["Poland","Warsaw."],["Netherlands","Amsterdam."],["Ethiopia","Addis Ababa."]];
+document.getElementById('cty').innerHTML=ctys.map(([c,t])=>`<div><b>${esc(c)}</b>${t?`<span>${esc(t)}</span>`:""}</div>`).join('');
+for(const k of ['fun','go'])document.getElementById('gal-'+k).innerHTML=gal.filter(g=>g[5]===k).map(([f,w,h,c,a])=>`<figure><img src="img/${f}.jpg" width="${w}" height="${h}" loading="lazy" alt="${esc(a)}"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+const cp=document.getElementById('copy'),cl=document.getElementById('copied');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('daizyanyesirineh@gmail.com');cl.textContent='Copied'}catch(e){cl.textContent='Select to copy'}setTimeout(()=>cl.textContent='Copy',2200)});
+}
+</script>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Enlarged photo"><button type="button" aria-label="Close">×</button><div id="lbm"></div><p id="lbc"></p></div>
+<script>
+{
+const lb=document.getElementById('lb'),m=document.getElementById('lbm'),c=document.getElementById('lbc');
+const close=()=>{lb.classList.remove('on');m.textContent='';};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('figure img, figure video');
+  if(t&&!lb.contains(t)){e.preventDefault();m.textContent='';const n=t.tagName==='VIDEO'?document.createElement('video'):document.createElement('img');
+    n.src=t.currentSrc||t.src;n.alt=t.alt||'';if(t.tagName==='VIDEO'){n.autoplay=true;n.loop=true;n.muted=true;n.controls=true;n.playsInline=true}
+    m.appendChild(n);c.textContent=t.closest('figure')?.querySelector('figcaption')?.textContent||'';lb.classList.add('on');return}
+  if(lb.classList.contains('on')&&(e.target===lb||e.target.tagName==='BUTTON'||e.target===m))close();
+});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+}
+</script>
+</body>
+</html>
